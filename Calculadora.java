@@ -3,7 +3,7 @@ public class Calculadora {
     //TODO borrar
 
     public static void sumar(int a, int b) {
-        System.out.println(a + b);
+        System.out.println(a - b);
     }
 
     public static void restar(int a, int b) {
