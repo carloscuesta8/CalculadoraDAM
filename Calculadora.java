@@ -13,6 +13,5 @@ public class Calculadora {
     }
 
     public static void main(String[] args) {
-        System.out.println("Calculadora de Carlos Cuesta");
-    }
+System.out.println("Bienvenido a la calculadora de Carlos Cuesta");    }
 }
