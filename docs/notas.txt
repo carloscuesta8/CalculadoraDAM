@@ -1,0 +1,5 @@
+fetch: Sirve para descargar los cambios de GitHub sin modificar mis archivos.
+pull: Sirve para descargar los cambios de GitHub y actualizar mis archivos.
+push: Se utiliza para subir los cambios que he guardado a GitHub.
+merge: Sirve para juntar los cambios de dos ramas en una.
+clone: Permite copiar un repositorio entero en mi ordenador.
